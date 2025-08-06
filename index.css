@@ -1,0 +1,286 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.d-flex {
+  position: relative;
+}
+.btn {
+  position: absolute;
+  left: 10.7vw;
+}
+.nav-link {
+  font-size: 500;
+  font-weight: bold;
+}
+.nav-link a:hover {
+  color: rgb(255, 0, 187);
+  border-bottom: 2px solid rgb(255, 145, 0);
+  transition: 3s ease;
+}
+.navbar-nav {
+  margin-left: 7em;
+  gap: 0.5em;
+}
+.nav a {
+  color: black;
+}
+.hero {
+  background: url("https://img.freepik.com/free-photo/christmas-travel-concept-with-airplane_23-2149573054.jpg")
+    center/cover no-repeat;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  background-blend-mode: darken;
+}
+.flag-icon {
+  width: 50px;
+  height: auto;
+  margin: 10px;
+}
+
+.main-card {
+  background: #d6d3d3;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  flex: 1 1 100%;
+  min-width: 500px;
+}
+
+.main-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.subcategory-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.subcard {
+  background: #f9f9f9;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  flex: 1 1 250px;
+  min-width: 250px;
+  transition: transform 0.3s ease;
+}
+.subcard:hover {
+  transform: scale(1.1);
+}
+.subcard h6 {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #00509e;
+  margin-bottom: 10px;
+}
+
+.subcard ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.subcard ul li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.mission-vision-section {
+  background-image: url("./images/mission-vission.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Semi-transparent white box */
+/* .mv-box {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+} */
+
+.mv-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f00606;
+}
+
+.mv-text {
+  font-size: 1rem;
+  color: #ffffff;
+  line-height: 1.6;
+}
+.partners-section {
+  background-color: #f8f9fa;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #003366;
+}
+
+.partner-logo-card {
+  background: #faf8f8;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.partner-logo-card:hover {
+  transform: scale(1.05);
+}
+
+.partner-logo-card img {
+  max-height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+.expert-section {
+  background-color: #f4e9e9;
+}
+
+.expert-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #003366;
+}
+
+.expert-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+.footer-section {
+  background-color: #f8f9fa;
+}
+
+.footer-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-heading {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.footer-list {
+  list-style: none;
+  padding-left: 0;
+  color: #333;
+}
+
+.footer-list li {
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 18px;
+}
+
+.footer-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #007bff;
+  font-size: 0.9rem;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 6px;
+  color: #003366;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #007f5f;
+}
+
+.btn-payment {
+  display: inline-block;
+  background-color: #2da4b4;
+  color: #000000;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+  position: absolute;
+  left: 70em;
+}
+
+.btn-payment:hover {
+  background: #4f4fa5;
+  color: #ffffff;
+}
+.newsletter {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+
+.newsletter-input {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  position: relative;
+}
+
+.btn-signup {
+  white-space: nowrap;
+  padding: 6px 12px;
+  border-radius: 4px;
+  position: absolute;
+  left: 14.5em;
+}
+.sticky-top {
+  z-index: 1030;
+}
+
+/* Extra spacing for nav links */
+.navbar-nav .nav-link {
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+/* Optional: spacing when collapsed on mobile */
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 1rem;
+  }
+  .navbar-nav .nav-link {
+    padding-left: 1rem;
+  }
+}
